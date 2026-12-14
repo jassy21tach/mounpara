@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mounpara</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <p class="tag">Natural Quality</p>
+      <h1 id="productName">Mounpara</h1>
+      <p id="productDescription" class="subtitle">Premium Mounpara product.</p>
+    </header>
+
+    <main class="layout">
+      <section class="card product">
+        <div class="badge">Best Seller</div>
+        <div class="product-image">M</div>
+        <div class="price-row">
+          <span id="productPrice" class="price">$29.99</span>
+          <span id="productCurrency" class="currency">USD</span>
+        </div>
+        <p class="stock">Available stock: <strong id="stock">0</strong></p>
+        <ul class="features">
+          <li>Authentic Mounpara quality</li>
+          <li>Fast local delivery</li>
+          <li>Simple cash-on-delivery order</li>
+        </ul>
+      </section>
+
+      <section class="card order">
+        <h2>Place Your Order</h2>
+        <form id="orderForm">
+          <label>
+            Full Name
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" required placeholder="Your phone number" />
+          </label>
+          <label>
+            Address
+            <input type="text" name="address" required placeholder="Delivery address" />
+          </label>
+          <label>
+            Quantity
+            <input type="number" name="quantity" min="1" value="1" required />
+          </label>
+          <div class="total">Total: <span id="total">$29.99</span></div>
+          <button type="submit">Order Mounpara</button>
+        </form>
+        <div id="msg" class="msg"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Mounpara. All rights reserved.</p>
+    </footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
